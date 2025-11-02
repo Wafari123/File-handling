@@ -1,0 +1,1 @@
+File in write mode...I am Penguin i am 1 year old/nFile in append mode...I am Wafari i am 25 years old
